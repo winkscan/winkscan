@@ -6,7 +6,8 @@ window.YEDU_I18N = {
       "description": "yedu shows live public transport schedules across Baltic cities, nearby stops on the map, and arrival times."
     },
     "nav": {
-      "download": "Download"
+      "download": "Download",
+      "openWeb": "Web version"
     },
     "hero": {
       "title": "Your ride shows up on time. Now you will too.",
@@ -52,6 +53,7 @@ window.YEDU_I18N = {
       ],
       "storeAvailable": "Available on",
       "storeGoogle": "Google Play",
+      "storeWeb": "Web",
       "storeSoon": "Coming to",
       "storeApple": "App Store",
       "photoAlt": "yedu — map and nearby stops"
@@ -145,7 +147,8 @@ window.YEDU_I18N = {
       "description": "yedu rāda aktuālo sabiedriskā transporta sarakstu Baltijas pilsētās, tuvākās pieturas kartē un ierašanās laiku."
     },
     "nav": {
-      "download": "Lejupielādēt"
+      "download": "Lejupielādēt",
+      "openWeb": "Tīmekļa versija"
     },
     "hero": {
       "title": "Tavs transports pienāk laikā. Tagad arī tu to zināsi.",
@@ -191,6 +194,7 @@ window.YEDU_I18N = {
       ],
       "storeAvailable": "Pieejams",
       "storeGoogle": "Google Play",
+      "storeWeb": "Web",
       "storeSoon": "Drīzumā",
       "storeApple": "App Store",
       "photoAlt": "yedu — karte un tuvākās pieturas"
@@ -284,7 +288,8 @@ window.YEDU_I18N = {
       "description": "yedu показывает актуальное расписание общественного транспорта городов Балтии, ближайшие остановки на карте и время прибытия."
     },
     "nav": {
-      "download": "Скачать"
+      "download": "Скачать",
+      "openWeb": "Веб-версия"
     },
     "hero": {
       "title": "Твой транспорт приходит вовремя. Теперь ты тоже будешь знать когда.",
@@ -330,6 +335,7 @@ window.YEDU_I18N = {
       ],
       "storeAvailable": "Доступно в",
       "storeGoogle": "Google Play",
+      "storeWeb": "Веб-версия",
       "storeSoon": "Скоро на",
       "storeApple": "App Store",
       "photoAlt": "yedu — карта и ближайшие остановки"
@@ -423,7 +429,8 @@ window.YEDU_I18N = {
       "description": "yedu показує актуальний розклад громадського транспорту балтійських міст, найближчі зупинки на карті та час прибуття."
     },
     "nav": {
-      "download": "Завантажити"
+      "download": "Завантажити",
+      "openWeb": "Веб-версія"
     },
     "hero": {
       "title": "Твій транспорт приїжджає вчасно. Тепер і ти будеш знати коли.",
@@ -469,6 +476,7 @@ window.YEDU_I18N = {
       ],
       "storeAvailable": "Доступно в",
       "storeGoogle": "Google Play",
+      "storeWeb": "Веб-версія",
       "storeSoon": "Скоро в",
       "storeApple": "App Store",
       "photoAlt": "yedu — карта і найближчі зупинки"
@@ -562,7 +570,8 @@ window.YEDU_I18N = {
       "description": "yedu pokazuje aktualny rozkład transportu publicznego w miastach bałtyckich, najbliższe przystanki na mapie oraz czas do przyjazdu."
     },
     "nav": {
-      "download": "Pobierz"
+      "download": "Pobierz",
+      "openWeb": "Wersja internetowa"
     },
     "hero": {
       "title": "Twój transport przyjeżdża na czas. Teraz Ty też będziesz to wiedzieć.",
@@ -608,6 +617,7 @@ window.YEDU_I18N = {
       ],
       "storeAvailable": "Dostępne w",
       "storeGoogle": "Google Play",
+      "storeWeb": "Wersja internetowa",
       "storeSoon": "Wkrótce w",
       "storeApple": "App Store",
       "photoAlt": "yedu — mapa i najbliższe przystanki"
@@ -701,7 +711,8 @@ window.YEDU_I18N = {
       "description": "yedu rodo aktualius viešojo transporto tvarkaraščius Baltijos miestuose, artimiausias stoteles žemėlapyje ir atvykimo laiką."
     },
     "nav": {
-      "download": "Atsisiųsti"
+      "download": "Atsisiųsti",
+      "openWeb": "Interneto versija"
     },
     "hero": {
       "title": "Tavo transportas atvyksta laiku. Dabar ir tu tai žinosi.",
@@ -747,6 +758,7 @@ window.YEDU_I18N = {
       ],
       "storeAvailable": "Pasiekiama",
       "storeGoogle": "Google Play",
+      "storeWeb": "Interneto versija",
       "storeSoon": "Netrukus",
       "storeApple": "App Store",
       "photoAlt": "yedu — žemėlapis ir artimiausios stotelės"
@@ -840,7 +852,8 @@ window.YEDU_I18N = {
       "description": "yedu näitab Balti riikide linnade ühistranspordi reaalajas sõiduplaane, lähimaid peatusi kaardil ja saabumisaegu."
     },
     "nav": {
-      "download": "Laadi alla"
+      "download": "Laadi alla",
+      "openWeb": "Veebiversioon"
     },
     "hero": {
       "title": "Sinu transport jõuab kohale õigel ajal. Nüüd tead sina ka, millal.",
@@ -886,6 +899,7 @@ window.YEDU_I18N = {
       ],
       "storeAvailable": "Saadaval",
       "storeGoogle": "Google Play",
+      "storeWeb": "Veebiversioon",
       "storeSoon": "Peagi",
       "storeApple": "App Store",
       "photoAlt": "yedu — kaart ja lähimad peatused"
